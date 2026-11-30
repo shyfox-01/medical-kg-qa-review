@@ -1,0 +1,20 @@
+Copyright (c) 2026 shyfox-01
+
+All rights reserved.
+
+This repository contains the source code of Medical GraphRAG, published so that it can be
+read and reviewed. You may view it here, link to it, and download and run it on
+your own computer to evaluate it. GitHub's Terms of Service also let GitHub users
+view and fork this repository on GitHub. Any other copying, redistributing or
+adapting of the code, documentation or images needs prior written permission,
+except where applicable law allows it, such as a short quotation with credit.
+
+THIRD-PARTY MATERIAL
+
+  Third-party code, data and models keep their own licences, which these terms
+  do not replace. See NOTICE.md for the upstream data and model terms. This project is a research demo, not clinically validated, and must not guide diagnosis, medication dosage or treatment decisions.
+
+NO WARRANTY
+
+  The software and documentation are provided "as is", without warranty of any
+  kind.

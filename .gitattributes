@@ -1,0 +1,10 @@
+# Store text with LF by default.
+* text=auto eol=lf
+
+# Keep PowerShell checkout line endings compatible with Windows.
+# New scripts contain English ASCII comments; preserve explicit UTF-8 encoding.
+*.ps1 text eol=crlf working-tree-encoding=UTF-8
+
+# Binary assets do not receive text conversion.
+*.png binary
+*.jpg binary
